@@ -1,0 +1,4 @@
+#!/bin/sh
+cd `dirname $0`
+../src/khaja_bittorrent2 -n .:../src $*
+# for shared lib, use: opp_run -l ../src/khaja_bittorrent2 -n .:../src $*

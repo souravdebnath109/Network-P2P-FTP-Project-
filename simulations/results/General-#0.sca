@@ -1,0 +1,226 @@
+version 3
+run General-0-20251030-11:16:53-17708
+attr configname General
+attr datetime 20251030-11:16:53
+attr datetimef 20251030-111653
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network khaja_bittorrent2.simulations.BitTorrentNet
+attr processid 17708
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network khaja_bittorrent2.simulations.BitTorrentNet
+config sim-time-limit 30s
+
+par BitTorrentNet.peer2.trackerPort$o.channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer2.trackerPort$o.channel disabled false
+attr mutable ""
+par BitTorrentNet.peer2.trackerPort$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer2.trackerPort$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer2.trackerPort$o.channel ber 0
+attr mutable ""
+par BitTorrentNet.peer2.trackerPort$o.channel per 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[0].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.tracker.ppp$o[0].channel disabled false
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.tracker.ppp$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.tracker.ppp$o[0].channel ber 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[0].channel per 0
+attr mutable ""
+par BitTorrentNet.peer3.trackerPort$o.channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer3.trackerPort$o.channel disabled false
+attr mutable ""
+par BitTorrentNet.peer3.trackerPort$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer3.trackerPort$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer3.trackerPort$o.channel ber 0
+attr mutable ""
+par BitTorrentNet.peer3.trackerPort$o.channel per 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[1].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.tracker.ppp$o[1].channel disabled false
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[1].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.tracker.ppp$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.tracker.ppp$o[1].channel ber 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[1].channel per 0
+attr mutable ""
+par BitTorrentNet.peer4.trackerPort$o.channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer4.trackerPort$o.channel disabled false
+attr mutable ""
+par BitTorrentNet.peer4.trackerPort$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer4.trackerPort$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer4.trackerPort$o.channel ber 0
+attr mutable ""
+par BitTorrentNet.peer4.trackerPort$o.channel per 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[2].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.tracker.ppp$o[2].channel disabled false
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[2].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.tracker.ppp$o[2].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.tracker.ppp$o[2].channel ber 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[2].channel per 0
+attr mutable ""
+par BitTorrentNet.peer5.trackerPort$o.channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer5.trackerPort$o.channel disabled false
+attr mutable ""
+par BitTorrentNet.peer5.trackerPort$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer5.trackerPort$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer5.trackerPort$o.channel ber 0
+attr mutable ""
+par BitTorrentNet.peer5.trackerPort$o.channel per 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[3].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.tracker.ppp$o[3].channel disabled false
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[3].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.tracker.ppp$o[3].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.tracker.ppp$o[3].channel ber 0
+attr mutable ""
+par BitTorrentNet.tracker.ppp$o[3].channel per 0
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[0].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer2.peerPort$o[0].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer2.peerPort$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer2.peerPort$o[0].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[0].channel per 0
+attr mutable ""
+par BitTorrentNet.peer3.peerPort$o[0].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer3.peerPort$o[0].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer3.peerPort$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer3.peerPort$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer3.peerPort$o[0].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer3.peerPort$o[0].channel per 0
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[1].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer2.peerPort$o[1].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[1].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer2.peerPort$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer2.peerPort$o[1].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[1].channel per 0
+attr mutable ""
+par BitTorrentNet.peer4.peerPort$o[0].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer4.peerPort$o[0].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer4.peerPort$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer4.peerPort$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer4.peerPort$o[0].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer4.peerPort$o[0].channel per 0
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[2].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer2.peerPort$o[2].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[2].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer2.peerPort$o[2].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer2.peerPort$o[2].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer2.peerPort$o[2].channel per 0
+attr mutable ""
+par BitTorrentNet.peer5.peerPort$o[0].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer5.peerPort$o[0].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer5.peerPort$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer5.peerPort$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer5.peerPort$o[0].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer5.peerPort$o[0].channel per 0
+attr mutable ""
+par BitTorrentNet.peer3.peerPort$o[1].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer3.peerPort$o[1].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer3.peerPort$o[1].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer3.peerPort$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer3.peerPort$o[1].channel ber 0
+attr mutable ""
+par BitTorrentNet.peer3.peerPort$o[1].channel per 0
+attr mutable ""
+par BitTorrentNet.peer4.peerPort$o[1].channel typename "\"khaja_bittorrent2.simulations.P2P\""
+par BitTorrentNet.peer4.peerPort$o[1].channel disabled false
+attr mutable ""
+par BitTorrentNet.peer4.peerPort$o[1].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par BitTorrentNet.peer4.peerPort$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par BitTorrentNet.peer4.peerPor
